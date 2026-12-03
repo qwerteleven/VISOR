@@ -29,7 +29,7 @@ jobs:
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
     - name: Install the code linting and formatting tool Ruff
-      run: pipx install ruff
+      run: pipx install ruff==0.16.4
     - name: Lint code with Ruff
       run: ruff check --output-format=github --target-version=py39
     - name: Check code formatting with Ruff
